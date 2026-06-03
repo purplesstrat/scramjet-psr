@@ -1,0 +1,51 @@
+<h1 align="center">Scramjet</h1>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Dragon-Gaming-Platforms/assets/main/dragon-login.png" height="425" />
+</div>
+
+---
+latest release of Scramjet easily deployable! simply fork this repository, name the new repository exactlyscramjet, click on GitHub actions, and click I understand my workflows, go ahead and enable them then wait for a while! Then visit https://YourUsernameHere.github.io/scramjet and enjoy!
+
+---
+
+Scramjet is an experimental interception-based web proxy designed to evade internet censorship and bypass arbitrary browser restrictions.<br><br>
+Scramjet allows you to sandbox arbitrary web content, bypass CORS restrictions on loading websites, and instrument and debug websites inside the browser itself. This is accomplished through a combination of interception, rewriting, and sandboxing techniques. You can learn more about the technical details <a href="https://developer.puter.com/blog/how-I-ported-the-web-to-the-web/"><strong>here</strong></a>.<br><br>
+
+## Supported Sites
+
+Some of the popular websites that Scramjet supports include:
+
+- [Google](https://google.com) (partial)
+- [Youtube](https://youtube.com)
+- [Spotify](https://spotify.com) (partial)
+- [Discord](https://discord.com)
+- [Reddit](https://reddit.com)
+- [GeForce NOW](https://play.geforcenow.com/)
+- [now.gg](https://now.gg)
+
+## Development
+
+### Dependencies
+
+- Recent versions of `node.js` and `pnpm`
+- `rustup`
+- `wasm-bindgen`
+- [Binaryen's `wasm-opt`](https://github.com/WebAssembly/binaryen)
+- [this `wasm-snip` fork](https://github.com/r58Playz/wasm-snip)
+
+#### Building
+
+- Clone the repository with `git clone --recursive https://github.com/MercuryWorkshop/scramjet`
+- Install the dependencies with `pnpm i`
+- Build the rewriter with `pnpm rewriter:build`
+- Build Scramjet with `pnpm build`
+
+### Running Scramjet Locally
+
+You can run the Scramjet dev server with the command
+
+```sh
+pnpm dev
+```
+
+The demo page for scramjet should now be running at <http://localhost:4141> and should rebuild upon a file being changed (excluding the rewriter).
